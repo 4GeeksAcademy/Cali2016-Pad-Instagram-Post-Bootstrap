@@ -1,0 +1,17 @@
+/* Make pills look like filled, rounded buttons and remove focus outline */
+.nav-pills .nav-link {
+    color: #6c757d; /* muted text */
+    padding: .4rem .6rem;
+    border-radius: .5rem;
+    transition: background-color .15s, color .15s;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #0d6efd; /* bootstrap primary */
+    color: #fff;
+}
+
+.nav-pills .nav-link:focus {
+    box-shadow: none;
+    outline: none;
+}
